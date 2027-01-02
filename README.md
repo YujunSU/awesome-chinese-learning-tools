@@ -18,6 +18,8 @@ A collection of useful online tools and resources for learning Mandarin Chinese.
 
 - [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) - Chinese grammar explanations organized by proficiency level.
 - [HSK Academy](https://www.hsk.academy/) - Resources for HSK learners.
+- [HSKBase](https://hskbase.com/) - Free HSK 3.0 & HSK 2.0 sample papers, complete 16,000-word vocabulary lists with pinyin and examples, and free Chinese study tools (HSK Text Checker, Pinyin Converter, Anki Word Extractor).
+
 
 ## Contributing
 
